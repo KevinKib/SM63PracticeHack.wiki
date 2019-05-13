@@ -1,5 +1,3 @@
-# KoopaShell v2.0 Documentation
-
 KoopaShell is a module created by [Jhynjhiruu](https://github.com/Jhynjhiruu) which is implemented in the Super Mario 63 Practice Hack. It is able to modify every variable in the game at any instant, which makes it very powerful.
 
 ## Introduction:
