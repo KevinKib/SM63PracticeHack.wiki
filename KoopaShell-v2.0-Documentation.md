@@ -17,13 +17,13 @@ Note: As of SM63 Practice Hack 1.9, some features may be missing or broken becau
 
 
 	Functions:
-		def	%name%	Defines a function %name%. The value in the first accumulator slot will be the data passed to the function when called. Subsequent commands
+		def %name%	Defines a function %name%. The value in the first accumulator slot will be the data passed to the function when called. Subsequent commands
 					will be added to the function, rather than executed, until 'ret' is input. If %name% is not passed, the value in the first accumulator slot
 					will be referenced instead.
 		ret 		Returns execution to where the function was called from, and finishes inputting while defining a function.
 	
 	Variables:
-	        lda	%name%	Loads the variable %name% into the accumulator. This preserves the data type of the variable. If the load/store mode is set to array, %name%
+	        lda %name%	Loads the variable %name% into the accumulator. This preserves the data type of the variable. If the load/store mode is set to array, %name%
 					should instead be a numerical index into the array. If it is not, the variable will be loaded as normal. If %name% is not passed, the value
 					in the first accumulator slot will be referenced instead.
 		sto %name%	Stores the value in the first accumulator slot to the variable %name%. This preserves the data type of the variable. If the load/store mode is
@@ -57,7 +57,7 @@ Note: As of SM63 Practice Hack 1.9, some features may be missing or broken becau
 	ActionScript 2.0 interaction:
 		aarg		Appends the value in the first accumulator slot to the argument array (see 'ext' below)
 		carg		Clears the argument array (see 'ext' below)
-		ext	%name%	Calls the function %name% with the data in the argument array as arguments. The first accumulator slot will be set to the returned data,
+		ext %name%	Calls the function %name% with the data in the argument array as arguments. The first accumulator slot will be set to the returned data,
 					if it is present. If %name% is not passed, the value in the first accumulator slot will be referenced instead.
 		map %name%	Maps the KoopaShell function %name% onto an ActionScript 2.0 function '_root.%name%'. The value in the first accumulator slot when 'ret' is
 					executed will be returned. If %name% is not passed, the value in the first accumulator slot will be referenced instead.
