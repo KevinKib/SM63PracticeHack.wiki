@@ -1,6 +1,6 @@
 KoopaShell is a module created by [Jhynjhiruu](https://github.com/Jhynjhiruu) which is implemented in the Super Mario 63 Practice Hack. It is able to modify every variable in the game at any instant, which makes it very powerful.
 
-## Introduction:
+## Introduction
 
 KoopaShell essentially simulates a very simple computer. At the core is a function called as often as possible that executes instructions one at a time from a list.
 
@@ -13,16 +13,17 @@ be mapped onto ActionScript 2.0 functions. The interpreter also supports calling
 
 Note: As of SM63 Practice Hack 1.9, some features may be missing or broken because I made typos or forgot to implement them.
 
-## Instruction set:
+## Instruction set
 
-Functions:
-def	%name%	Defines a function %name%. The value in the first accumulator slot will be the data passed to the function when called. Subsequent commands
+
+	Functions:
+		def	%name%	Defines a function %name%. The value in the first accumulator slot will be the data passed to the function when called. Subsequent commands
 					will be added to the function, rather than executed, until 'ret' is input. If %name% is not passed, the value in the first accumulator slot
 					will be referenced instead.
 		ret 		Returns execution to where the function was called from, and finishes inputting while defining a function.
 	
 	Variables:
-	    lda	%name%	Loads the variable %name% into the accumulator. This preserves the data type of the variable. If the load/store mode is set to array, %name%
+	        lda	%name%	Loads the variable %name% into the accumulator. This preserves the data type of the variable. If the load/store mode is set to array, %name%
 					should instead be a numerical index into the array. If it is not, the variable will be loaded as normal. If %name% is not passed, the value
 					in the first accumulator slot will be referenced instead.
 		sto %name%	Stores the value in the first accumulator slot to the variable %name%. This preserves the data type of the variable. If the load/store mode is
