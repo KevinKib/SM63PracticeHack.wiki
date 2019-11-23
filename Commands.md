@@ -181,6 +181,16 @@ Writing 'lives infinite' will prevent Mario from ever game-overing.
 
 * **bool**: Future state of the chosen nozzles. Can be either true or false.
 
+***
+</details>
+
+<details>
+<summary>cap</summary>
+
+> Returns the latest position the player has warped into.
+
+**Syntax :** latestwarpposition / lwp
+
 </details>
 
 ***
@@ -283,6 +293,15 @@ Writing 'lives infinite' will prevent Mario from ever game-overing.
 
 ### Other
 
+<details>
+<summary>last</summary>
+
+> Re-executes the last command that was executed.
+
+**Syntax :** last / l
+
+***
+</details>
 
 <details>
 <summary>levelname</summary>
@@ -294,13 +313,22 @@ Writing 'lives infinite' will prevent Mario from ever game-overing.
 ***
 </details>
 
+<details>
+<summary>position</summary>
+
+> Returns the current position of the player.
+
+**Syntax :** position / pos
+
+***
+</details>
 
 <details>
-<summary>last</summary>
+<summary>latestwarpposition</summary>
 
-> Re-executes the last command that was executed.
+> Returns the latest position the player has warped into.
 
-**Syntax :** last / l
+**Syntax :** latestwarpposition / lwp
 
 ***
 </details>
