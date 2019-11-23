@@ -1,5 +1,89 @@
 This page documentates every existing command, and how to use them.
 
+### Savestates
+
+<details>
+<summary>savestate</summary>
+
+> Creates a new savestate, that can be loaded in the future using the **loadstate** command.
+
+A savestate saves in-game data, such as the amount of health and water, current held stars and star coins, nozzles currently available, currently held nozzle, etc.
+
+**Syntax :** savestate / ss [name]
+
+* **name** : Name of the savestate.
+
+***
+</details>
+
+<details>
+<summary>loadstate</summary>
+
+> Loads a previously created savestate.
+
+**Syntax :** loadstate / ls [name]
+
+* **name** : Name of the savestate.
+
+</details>
+
+***
+
+### Tools
+
+<details>
+<summary>timer</summary>
+
+> Manages the state of the timer.
+
+**Syntax :** timer / t [start|stop|reset]
+
+* **start**: Starts the timer.
+
+* **stop**: Stops the timer.
+
+* **reset**: Resets the timer; makes it automatically start on the next loading zone.
+
+***
+</details>
+
+
+<details>
+<summary>warp</summary>
+
+> Warps the player to a specific section.
+
+**Syntax :** warp / w [name] [playerX] [playerY] [cameraX] [cameraY]
+
+* **name**: Name of that specific section. A list of the sections is available [here](https://docs.google.com/spreadsheets/d/1FLYArXZ4g_c7-L8tu4j_GyHaQ-BDFCvdqIluxmHcKkU/edit#gid=559521057).
+
+* **coordinates**: Coordinates of the starting location of the player (4 parameters).
+
+***
+</details>
+
+<details>
+<summary>individuallevel</summary>
+
+> Starts an individual level.
+
+**Syntax :** individuallevel / il [world] [type]
+
+* **world**: Name of the world in which the individual level will be played. Can be chosen between these : bob - sl - ssl - hmc - bm - wdw - lll - ttm - ttc - rr - sotm - jrb - tidal - sots - ff - thwc - coe - mm - gos - eotmk
+
+* **type**: The type of individual level that will be performed.
+Can be either:
+- **100 / all** : Starts a world from scratch. Collect every star and star coin from the world.
+- **starsfludd** : Starts a world with every nozzle. Collect every star from the world.
+- **starfludd / sf** : Starts a world with every nozzle. Collect one star from the world. Number of the star has to be precised right after. Example : "il bob starfludd 4"
+- **stars** : From scratch. Collect every star from the world.
+- **star** : From scratch. Collect one specific from the world. Number of the star has to be precised right after. Example : "il bob star 4"
+- **starcoins / starcoin** : From scratch. Collect every star coin from the world.
+
+</details>
+
+***
+
 ### Ingame data
 
 <details>
@@ -198,59 +282,6 @@ Writing 'lives infinite' will prevent Mario from ever game-overing.
 ***
 
 ### Other
-
-<details>
-<summary>timer</summary>
-
-> Manages the state of the timer.
-
-**Syntax :** timer / t [start|stop|reset]
-
-* **start**: Starts the timer.
-
-* **stop**: Stops the timer.
-
-* **reset**: Resets the timer; makes it automatically start on the next loading zone.
-
-***
-</details>
-
-
-<details>
-<summary>warp</summary>
-
-> Warps the player to a specific section.
-
-**Syntax :** warp / w [name] [playerX] [playerY] [cameraX] [cameraY]
-
-* **name**: Name of that specific section. A list of the sections is available [here](https://docs.google.com/spreadsheets/d/1FLYArXZ4g_c7-L8tu4j_GyHaQ-BDFCvdqIluxmHcKkU/edit#gid=559521057).
-
-* **coordinates**: Coordinates of the starting location of the player (4 parameters).
-
-***
-</details>
-
-
-<details>
-<summary>individuallevel</summary>
-
-> Starts an individual level.
-
-**Syntax :** individuallevel / il [world] [type]
-
-* **world**: Name of the world in which the individual level will be played. Can be chosen between these : bob - sl - ssl - hmc - bm - wdw - lll - ttm - ttc - rr - sotm - jrb - tidal - sots - ff - thwc - coe - mm - gos - eotmk
-
-* **type**: The type of individual level that will be performed.
-Can be either:
-- **100 / all** : Starts a world from scratch. Collect every star and star coin from the world.
-- **starsfludd** : Starts a world with every nozzle. Collect every star from the world.
-- **starfludd / sf** : Starts a world with every nozzle. Collect one star from the world. Number of the star has to be precised right after. Example : "il bob starfludd 4"
-- **stars** : From scratch. Collect every star from the world.
-- **star** : From scratch. Collect one specific from the world. Number of the star has to be precised right after. Example : "il bob star 4"
-- **starcoins / starcoin** : From scratch. Collect every star coin from the world.
-
-***
-</details>
 
 
 <details>
