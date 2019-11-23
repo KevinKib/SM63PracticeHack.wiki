@@ -271,7 +271,5 @@ Can be either:
 
 **Syntax :** last / l
 
-Calling last after another last command doesn't create an infinite loop : instead, it executes the last command that wasn't 'last'.
-
 ***
 </details>
