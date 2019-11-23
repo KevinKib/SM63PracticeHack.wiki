@@ -1,4 +1,4 @@
-## Commands
+This page documentates every existing command, and how to use them.
 
 ### Ingame data
 
