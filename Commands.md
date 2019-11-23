@@ -187,9 +187,15 @@ Writing 'lives infinite' will prevent Mario from ever game-overing.
 <details>
 <summary>cap</summary>
 
-> Returns the latest position the player has warped into.
+> Sets the state of the caps the player currently has.
 
-**Syntax :** latestwarpposition / lwp
+**Syntax :** cap [type|none] [boolean]
+
+* **type**: Cap type. Can be either : invisible - invincible - metal - wing.
+
+* **none**: This option resets all player caps.
+
+* **boolean**: True or false.
 
 </details>
 
