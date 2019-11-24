@@ -69,16 +69,17 @@ A savestate saves in-game data, such as the amount of health and water, current 
 
 **Syntax :** individuallevel / il [world] [type]
 
-* **world**: Name of the world in which the individual level will be played. Can be chosen between these : bob - sl - ssl - hmc - bm - wdw - lll - ttm - ttc - rr - sotm - jrb - tidal - sots - ff - thwc - coe - mm - gos - eotmk
+* **world**: Name of the world in which the individual level will be played. Can be chosen between these : bob - sl - ssl - hmc - bm - wdw - lll - ttm - ttc - rr - sotm - jrb - tidal - sots - ff - thwc - coe - mm - gos - eotmk - b1reds - b2reds - b3reds
 
 * **type**: The type of individual level that will be performed.
 Can be either:
 - **100 / all** : Starts a world from scratch. Collect every star and star coin from the world.
-- **starsfludd** : Starts a world with every nozzle. Collect every star from the world.
-- **starfludd / sf** : Starts a world with every nozzle. Collect one star from the world. Number of the star has to be precised right after. Example : "il bob starfludd 4"
-- **stars** : From scratch. Collect every star from the world.
-- **star** : From scratch. Collect one specific from the world. Number of the star has to be precised right after. Example : "il bob star 4"
-- **starcoins / starcoin** : From scratch. Collect every star coin from the world.
+- **allstars** : Collect every star from the world.
+- **allstarcoins** : Collect every star coin from the world.
+- **star** : Collect one specific from the world. Number of the star has to be precised right after. Example : "il bob star 4"
+- **starcoin** : Collect one specific star coin from the world. Number of the star has to be precised right after. Example : "il ssl starcoin 2"
+- **nms** : Collect a certain amount of stars and star coins from the world. Example : "il ssl nms 2 1" means that you need to collect 2 stars and 1 star coin in SSL for the timer to end.
+
 
 </details>
 
@@ -189,13 +190,15 @@ Writing 'lives infinite' will prevent Mario from ever game-overing.
 
 > Sets the state of the caps the player currently has.
 
-**Syntax :** cap [type|none] [boolean]
+**Syntax :** cap [type|none] [boolean] [time]
 
 * **type**: Cap type. Can be either : invisible - invincible - metal - wing.
 
 * **none**: This option resets all player caps.
 
 * **boolean**: True or false.
+
+* **time**: Decides for how long the cap will be enabled.
 
 </details>
 
