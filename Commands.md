@@ -1,3 +1,5 @@
+**Outdated**
+
 This page documentates every existing command, and how to use them.
 
 ### Savestates
